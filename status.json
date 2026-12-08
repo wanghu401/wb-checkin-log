@@ -1,13 +1,13 @@
 {
- "action": "already",
+ "action": "checked_in",
  "credit": 100,
- "streak_days": 70,
- "total_credits": 7000,
+ "streak_days": 71,
+ "total_credits": 7100,
  "activity_name": "Buddy应用",
  "start_time": "2026-09-30",
  "end_time": "2026-12-31",
- "end_left_days": 23,
- "token_days_left": 10.5,
- "date": "2026-12-08",
- "run_at": "2026-12-08T22:49:51+08:00"
+ "end_left_days": 22,
+ "token_days_left": 10.3,
+ "date": "2026-12-09",
+ "run_at": "2026-12-09T02:58:19+08:00"
 }
