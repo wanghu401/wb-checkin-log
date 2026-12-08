@@ -1,5 +1,5 @@
 {
- "action": "checked_in",
+ "action": "already",
  "credit": 100,
  "streak_days": 70,
  "total_credits": 7000,
@@ -7,7 +7,7 @@
  "start_time": "2026-09-30",
  "end_time": "2026-12-31",
  "end_left_days": 23,
- "token_days_left": 11.3,
+ "token_days_left": 10.6,
  "date": "2026-12-08",
- "run_at": "2026-12-08T04:07:25+08:00"
+ "run_at": "2026-12-08T19:48:04+08:00"
 }
